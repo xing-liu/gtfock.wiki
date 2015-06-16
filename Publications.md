@@ -1,1 +1,3 @@
-1. Xing Liu, Aftab Patel and Edmond Chow, '' A New Scalable Parallel Algorithm for Fock Matrix Construction,'' In 28th IEEE International Parallel & Distributed Processing Symposium (IPDPS), Phoenix, AZ, May 19-23, 2014.
+1. X. Liu, A. Patel and E. Chow, '' A New Scalable Parallel Algorithm for Fock Matrix Construction,'' In 28th IEEE International Parallel & Distributed Processing Symposium (IPDPS), Phoenix, AZ, May 19-23, 2014.
+2. E. Chow, X. Liu, M. Smelyanskiy, and J. R. Hammond, Parallel Scalability of Hartree-Fock Calculations, The Journal of Chemical Physics, 142, 104103 (2015).
+3. E. Chow, X. Liu, S. Misra, M. Dukhan, M. Smelyanskiy, J. R. Hammond, Y. Du, X.-K. Liao, and P. Dubey, Scaling Up Hartree–Fock Calculations on Tianhe-2, International Journal of High Performance Computing Applications, 2015, to appear.
